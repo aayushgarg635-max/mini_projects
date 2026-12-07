@@ -9,4 +9,6 @@ This repo consists of some mini projects in python :
 - and some more
 
 like expense tracker
-- inventory management
+- inventory management/ library
+- AI  chatbot
+- 
