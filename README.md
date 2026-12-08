@@ -8,4 +8,4 @@ This repo consists of some mini projects in python :
 - expense tracker
 - inventory management/ library
 - student report card
-- 
+- number analyser
