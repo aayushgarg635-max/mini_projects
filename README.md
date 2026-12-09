@@ -9,3 +9,4 @@ This repo consists of some mini projects in python :
 - inventory management/ library
 - student report card
 - number analyser
+- ROBO speaker
