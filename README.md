@@ -1,12 +1,12 @@
 This repo consists of some mini projects in python :
-- snake water gun game
-- basic calculator
-- mini ATM 
-- quiz game
-- perfect guess
+- snake water gun game - done
+- basic calculator - done
+- mini ATM - done
+- quiz game - done
+- perfect guess - done
 - Advanced atm stimulator
 - expense tracker
 - inventory management/ library
-- student report card
-- number analyser
-- ROBO speaker
+- student report card - done
+- number analyser - done
+- ROBO speaker- done
