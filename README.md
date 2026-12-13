@@ -10,4 +10,6 @@ This repo consists of some mini projects in python :
 - student report card - done
 - number analyser - done
 - ROBO speaker- done
-- i will add some more programs very soon 
+- i will add some more programs very soon like
+- weather app
+- to do application
