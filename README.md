@@ -13,3 +13,5 @@ This repo consists of some mini projects in python :
 - i will add some more programs very soon like
 - weather app
 - to do application
+- AI chatbot
+- Jarvis 
