@@ -11,7 +11,7 @@ This repo consists of some mini projects in python :
 - number analyser - done
 - ROBO speaker- done
 - Expense tracker - WORK IN PROGRESS
-- i will add some more programs very soon like
+- i will add some more programs of intermediate level very soon like
 - weather app
 - to do application
 - AI chatbot
